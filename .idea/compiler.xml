@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="21" />
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="trainersight.common" options="-AoutRefMapFile=C:\Modding\TrainerSight\common\build\classes\java\main\trainersight-common-common-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Modding\TrainerSight\common\build\loom-cache\mixin-map-loom.mappings.1_21_1.layered+hash.40545-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Gaming\.gradle\caches\fabric-loom\1.21.1\loom.mappings.1_21_1.layered+hash.40545-v2\mappings.tiny" />
+      <module name="trainersight.common.main" options="-AoutRefMapFile=C:\Modding\TrainerSight\common\build\classes\java\main\trainersight-common-common-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Modding\TrainerSight\common\build\loom-cache\mixin-map-loom.mappings.1_21_1.layered+hash.40545-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Gaming\.gradle\caches\fabric-loom\1.21.1\loom.mappings.1_21_1.layered+hash.40545-v2\mappings.tiny" />
+      <module name="trainersight.common.test" options="-AoutRefMapFile=C:\Modding\TrainerSight\common\build\classes\java\test\test-trainersight-common-common-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Modding\TrainerSight\common\build\loom-cache\mixin-map-loom.mappings.1_21_1.layered+hash.40545-v2.test.tiny -AinMapFileNamedIntermediary=C:\Users\Gaming\.gradle\caches\fabric-loom\1.21.1\loom.mappings.1_21_1.layered+hash.40545-v2\mappings.tiny" />
+      <module name="trainersight.fabric" options="-AoutRefMapFile=C:\Modding\TrainerSight\fabric\build\classes\java\main\trainersight-fabric-fabric-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Modding\TrainerSight\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_1.layered+hash.40545-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Gaming\.gradle\caches\fabric-loom\1.21.1\loom.mappings.1_21_1.layered+hash.40545-v2\mappings.tiny" />
+      <module name="trainersight.fabric.main" options="-AoutRefMapFile=C:\Modding\TrainerSight\fabric\build\classes\java\main\trainersight-fabric-fabric-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Modding\TrainerSight\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_1.layered+hash.40545-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Gaming\.gradle\caches\fabric-loom\1.21.1\loom.mappings.1_21_1.layered+hash.40545-v2\mappings.tiny" />
+      <module name="trainersight.fabric.test" options="-AoutRefMapFile=C:\Modding\TrainerSight\fabric\build\classes\java\test\test-trainersight-fabric-fabric-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Modding\TrainerSight\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_1.layered+hash.40545-v2.test.tiny -AinMapFileNamedIntermediary=C:\Users\Gaming\.gradle\caches\fabric-loom\1.21.1\loom.mappings.1_21_1.layered+hash.40545-v2\mappings.tiny" />
+    </option>
+  </component>
+</project>

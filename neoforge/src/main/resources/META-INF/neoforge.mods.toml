@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "trainersight"
+version = "${version}"
+displayName = "Trainer Sight"
+authors = "antan"
+description = "Admins can activate individual Cobblemon trainers to automatically challenge players who enter their line of sight."
+displayTest = "IGNORE_ALL_VERSION"
+
+[[dependencies.trainersight]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.trainersight]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.trainersight]]
+modId = "cobblemon"
+type = "required"
+versionRange = "[1.8.2,)"
+ordering = "AFTER"
+side = "BOTH"
